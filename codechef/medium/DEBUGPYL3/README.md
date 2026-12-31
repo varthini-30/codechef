@@ -43,9 +43,9 @@ It is clearly saying that a : (colon) is expected after the IF statement. The er
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.00 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T16:10:26.675Z  
+**Submitted:** 2026-12-31T15:11:44.838Z  
 
 ```py
 age = 28
