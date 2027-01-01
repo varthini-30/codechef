@@ -44,12 +44,12 @@ Output
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T05:40:12.280Z  
+**Submitted:** 2027-01-01T05:40:45.538Z  
 
 ```py
 num = int(input())
 count = 0
-i=0
+
 while num != 0:
     # Update your code below this line
     num=num//10
