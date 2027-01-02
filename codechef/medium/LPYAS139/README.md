@@ -1,0 +1,44 @@
+# LPYAS139
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+Write a function named **calculatePower** that takes two integer, **base** and **exponent** respectively, and returns the result of raising **base** to the power of **exponent** 
+
+### Sample 1:
+Input
+Output
+```
+2 3
+```
+```
+8
+```
+
+## Solution
+
+**Language:** Python  
+**Runtime:** 0.01 s  
+**Memory:** N/A  
+**Submitted:** 2027-01-02T02:20:01.367Z  
+
+```py
+def calculate_power(base, exponent):
+    #write your code here
+    m=base**exponent
+    return m
+    
+def main():
+    base, exponent = map(int, input().split())
+    result = calculate_power(base, exponent)
+    print(result)
+
+
+main()
+
+```
+
+---
+
+[View on CodeChef](https://www.codechef.com/problems/LPYAS139)
