@@ -3,7 +3,7 @@
 t=int(input())
 for i in range(t):
     X, Y = map(int, input().split())
-    if X==Y and (X>0 or Y>0):
+    if X==Y and (X>0 and Y>0):
         print('YES')
     else:
         print('NO')
