@@ -30,13 +30,13 @@ Output
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T02:04:07.491Z  
+**Submitted:** 2027-01-02T02:05:05.360Z  
 
 ```py
 two = 2
 three = 3
 four = 4
-for i in range(2,5):
+for i in range(two,four+1):
     print(i**2)
     print(i**3)
 ```
