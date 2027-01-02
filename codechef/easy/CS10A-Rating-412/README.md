@@ -45,9 +45,9 @@ NO
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.01 s  
+**Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-02T14:59:51.959Z  
+**Submitted:** 2027-01-02T15:00:02.168Z  
 
 ```py
 # The code below is incorrect. Debug the code to solve this problem
@@ -55,7 +55,7 @@ NO
 t=int(input())
 for i in range(t):
     X, Y = map(int, input().split())
-    if X==Y and (X>0 or Y>0):
+    if X==Y and (X>0 and Y>0):
         print('YES')
     else:
         print('NO')
